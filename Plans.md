@@ -1,5 +1,5 @@
 ### Welcome to the pomaranczki/orange3 wiki!
-
+[[Workflow info|Workflow]]
 # This page shows our plans and accomplishments.
 Before every week, TODO list for those days will appear here.
 Every task has one of following 3 statuses: 
