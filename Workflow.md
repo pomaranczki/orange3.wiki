@@ -1,5 +1,5 @@
 ### Welcome to the pomaranczki/orange3 wiki!
-[[Plans|Plans]]
+[[Plans|Home]]
 
 ***
 
