@@ -1,4 +1,7 @@
 ### Welcome to the pomaranczki/orange3 wiki!
+[[Plans|Plans]]
+
+***
 
 # This page lists our general resolutions about coding workflow.
  
