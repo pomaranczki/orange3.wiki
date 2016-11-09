@@ -16,4 +16,4 @@ Every task has one of following 3 statuses:
 * **Create a project plan [IN PROGRESS]**
 * Create an organisation on GitHub [DONE]
 * Fork Orange3 repository [DONE]
-* Create a team on Slack [[DONE](www.pomaranczki.slack.com)]
+* Create a team on Slack [[DONE](https://pomaranczki.slack.com)]
