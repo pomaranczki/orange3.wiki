@@ -12,7 +12,7 @@ Every task has one of following 3 statuses:
  
 ***
 
-## Week 1 
+## Week 1 [7-13 XI 2016] 
 * **Create a project plan [IN PROGRESS]**
 * Create an organisation on GitHub [DONE]
 * Fork Orange3 repository [DONE]
