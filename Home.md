@@ -13,7 +13,11 @@ Every task has one of following 3 statuses:
 ***
 
 ## Week 1 [7-13 XI 2016] 
-* **Create a project plan [IN PROGRESS]**
+* Create a project plan [DONE] # but next tasks emerged
 * Create an organisation on GitHub [DONE]
 * Fork Orange3 repository [DONE]
 * Create a team on Slack [[DONE](https://pomaranczki.slack.com)]
+
+## Week 2 [14-20 XI 2016] 
+* **Create a detailed list of statistical tests we'll implement AKA choose reasonable subset of all existing statistical tests, which will be applicable in most cases [IN PROGRESS]**]
+* Port Correlations widget from Orange2 to Orange3 [TODO]
