@@ -19,5 +19,5 @@ Every task has one of following 3 statuses:
 * Create a team on Slack [[DONE](https://pomaranczki.slack.com)]
 
 ## Week 2 [14-20 XI 2016] 
-* **Create a detailed list of statistical tests we'll implement AKA choose reasonable subset of all existing statistical tests, which will be applicable in most cases [IN PROGRESS]**]
+* **Create a detailed list of statistical tests we'll implement AKA choose reasonable subset of all existing statistical tests, which will be applicable in most cases [IN PROGRESS]**
 * Port Correlations widget from Orange2 to Orange3 [TODO]
