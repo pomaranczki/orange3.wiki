@@ -5,10 +5,11 @@
 
 # This page shows our plans and accomplishments.
 Before every week, TODO list for those days will appear here.
-Every task has one of following 3 statuses: 
+Every task has one of following 4 statuses: 
 * TODO
 * IN PROGRESS
 * DONE
+* MOVED TO NEXT WEEK
  
 ***
 
@@ -19,5 +20,9 @@ Every task has one of following 3 statuses:
 * Create a team on Slack [[DONE](https://pomaranczki.slack.com)]
 
 ## Week 2 [14-20 XI 2016] 
-* **Create a detailed list of statistical tests we'll implement AKA choose reasonable subset of all existing statistical tests, which will be applicable in most cases [IN PROGRESS]**
+* Create a detailed list of statistical tests we'll implement AKA choose reasonable subset of all existing statistical tests, which will be applicable in most cases [DONE]
+* Port Correlations widget from Orange2 to Orange3 [MOVED TO NEXT WEEK]
+
+## Week 3 [21-27 XI 2016] 
 * Port Correlations widget from Orange2 to Orange3 [TODO]
+* Improve existing BoxPlot widget [TODO]
