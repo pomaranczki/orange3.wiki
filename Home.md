@@ -25,4 +25,4 @@ Every task has one of following 4 statuses:
 
 ## Week 3 [21-27 XI 2016] 
 * Port Correlations widget from Orange2 to Orange3 [TODO]
-* Improve existing BoxPlot widget [TODO]
+* Improve existing Box Plot widget [TODO]
