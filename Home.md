@@ -24,5 +24,11 @@ Every task has one of following 4 statuses:
 * Port Correlations widget from Orange2 to Orange3 [MOVED TO NEXT WEEK]
 
 ## Week 3 [21-27 XI 2016] 
-* Port Correlations widget from Orange2 to Orange3 [TODO]
+* Port Correlations widget from Orange2 to Orange3 [MOVED TO NEXT WEEK]
+* Improve existing Box Plot widget [MOVED TO NEXT WEEK]
+
+_Digging through the code is really time-consuming ;)_
+
+## Week 4 [28 XI-04 XI 2016] 
+* Port Correlations widget from Orange2 to Orange3 [IN PROGRESS]
 * Improve existing Box Plot widget [TODO]
