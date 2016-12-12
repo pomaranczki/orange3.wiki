@@ -36,5 +36,11 @@ _Digging through the code is really time-consuming ;)_
 _Life is engaging ;)_
 
 ## Week 5 [05-11 XII 2016] 
+* Port Correlations widget from Orange2 to Orange3 [MOVED TO NEXT WEEK]
+* Improve existing Box Plot widget [MOVED TO NEXT WEEK]
+
+_Motivation..._
+
+## Week 6 [12-18 XII 2016] 
 * Port Correlations widget from Orange2 to Orange3 [IN PROGRESS]
 * Improve existing Box Plot widget [TODO]
