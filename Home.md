@@ -48,5 +48,12 @@ _Motivation..._
 ## Week 7 [19-25 XII 2016]
 **Holidays**
 
-## Week 7 [19-25 XII 2016]
+## Week 8 [26 XII 2016 - 1 I 2016]
 **Holidays**
+
+## Week 9 [1-8 I 2016]
+**Holidays**
+
+## Week 10 [9-15 I 2016]
+* Port Correlations widget from Orange2 to Orange3 [IN PROGRESS]
+* Improve existing Box Plot widget [IN PROGRESS]
