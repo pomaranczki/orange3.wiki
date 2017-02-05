@@ -55,5 +55,14 @@ _Motivation..._
 **Holidays**
 
 ## Week 10 [9-15 I 2016]
-* Port Correlations widget from Orange2 to Orange3 [IN PROGRESS]
-* Improve existing Box Plot widget [IN PROGRESS]
+* Port Correlations widget from Orange2 to Orange3 [DONE]
+* Improve existing Box Plot widget [DONE]
+
+## Week 11 [16-22 I 2016]
+* Statistics add-on basics [DONE]
+
+## Week 12 [23-29 I 2016]
+* Statistics add-on [DONE]
+
+## Week 13 [30 I 2016 - 5 II 2017]
+* General improves before University project end [DONE]
